@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Page Redirect</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>🔗 Page Redirect</h1>
+
+      <div class="form-section">
+        <h2>Add New Redirect</h2>
+        <div class="form-group">
+          <label for="fromUrl">From URL (contains):</label>
+          <input type="text" id="fromUrl" placeholder="e.g., example.com" />
+        </div>
+
+        <div class="form-group">
+          <label for="toUrl">To URL (redirect to):</label>
+          <input
+            type="text"
+            id="toUrl"
+            placeholder="e.g., https://newsite.com"
+          />
+        </div>
+
+        <button id="addBtn" class="btn btn-primary">Add Redirect</button>
+      </div>
+
+      <div class="redirects-section">
+        <h2>Active Redirects</h2>
+        <div id="redirectsList" class="redirects-list">
+          <p class="empty-state">No redirects added yet</p>
+        </div>
+      </div>
+
+      <div class="actions">
+        <button id="clearAllBtn" class="btn btn-danger">Clear All</button>
+      </div>
+    </div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
